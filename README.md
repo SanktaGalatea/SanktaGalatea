@@ -1,13 +1,13 @@
 
 > 𝐢𝐧𝐠𝐫𝐢D | she/her.
 > 
-> 𝐰𝐫𝐢𝐭𝐞𝐫, 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐜𝐨𝐝𝐞 -- html, css, and looking to get into compsci.
+> 𝐰𝐫𝐢𝐭𝐞𝐫, 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐜𝐨𝐝𝐞 -- software development student.
 > 
 > using this as a repository for my personal works - homework, notes, etc.
 > 
 > i'll make this look better in the future, bear with me for the moment, lol
 
-     » [Memories of What I've Done - PERSONA 3 RELOAD x LINKIN PARK] «
+                      » [fake wings / Yuki Kajiura] «
                             0:58 ─〇───── 3:16
                           ⇄   ◃◃   ⅠⅠ   ▹▹   ↻
 
