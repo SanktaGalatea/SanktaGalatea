@@ -4,8 +4,9 @@
 > 𝐰𝐫𝐢𝐭𝐞𝐫, 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐜𝐨𝐝𝐞 -- software development student.
 > 
 > using this as a repository for my personal works - homework, notes, etc.
-> 
-> i'll make this look better in the future, bear with me for the moment, lol
+>
+> "dear my love, sweet morning light, wait for me, you've gone much further,
+>                                                          too far"
 
                       » [fake wings / Yuki Kajiura] «
                             0:58 ─〇───── 3:16
