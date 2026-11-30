@@ -1,5 +1,5 @@
 
-> 𝐢𝐧𝐠𝐫𝐢D | she/her.
+> 𝐢𝐧𝐠𝐫𝐢𝐝 | she/her.
 > 
 > 𝐰𝐫𝐢𝐭𝐞𝐫, 𝐥𝐞𝐚𝐫𝐧𝐢𝐧𝐠 𝐜𝐨𝐝𝐞 -- software development student.
 > 
